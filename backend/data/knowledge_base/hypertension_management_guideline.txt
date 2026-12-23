@@ -1,0 +1,5 @@
+Hypertension Clinical Protocol (Adult Outpatient Care)
+Normal blood pressure is below 120/80 mmHg. Elevated BP is 120-129/<80 mmHg. Stage 1 hypertension is 130-139 or 80-89 mmHg; Stage 2 is >=140 or >=90 mmHg.
+Hypertensive Crisis Warning: If systolic BP >= 180 mmHg or diastolic BP >= 120 mmHg WITH chest pain, shortness of breath, severe headache, vision changes, or numbness, treat as a medical emergency and call Rescue 1122 immediately.
+Lifestyle & Dietary Guidance: Limit sodium intake below 2,300 mg/day (ideally 1,500 mg/day), adopt DASH diet (fruits, vegetables, whole grains, low-fat dairy), engage in 150 minutes/week of moderate aerobic activity, avoid tobacco, and monitor home BP twice daily before morning and evening doses.
+Follow-up: Patients starting antihypertensives (ACE inhibitors, ARBs, CCBs, or thiazides) require a Cardiology or Internal Medicine review within 2 to 4 weeks with renal function and electrolyte check.

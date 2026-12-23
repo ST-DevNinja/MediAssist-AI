@@ -1,0 +1,192 @@
+[
+  {
+    "doc": "Cardiology Triage Sop",
+    "chunk_index": 0,
+    "text": "# Faiz Memorial Hospital — Cardiology & Chest Pain Triage SOP ## Acute Coronary Syndrome (ACS) & Chest Pain Protocol Patients presenting with exertional chest pain, pressure radiating to the left arm, jaw, or back, diaphoresis, or severe shortness of breath must be immediately directed to Emergency Services (Rescue 1122) or the nearest Emergency Department. Do not wait for routine outpatient booking when acute cardiac red flags are present. ## Hypertension & Outpatient Cardiology Follow-Up For s"
+  },
+  {
+    "doc": "Cardiology Triage Sop",
+    "chunk_index": 1,
+    "text": "c red flags are present. ## Hypertension & Outpatient Cardiology Follow-Up For stable blood pressure elevation (e.g., 140/90 to 159/99 mmHg) without chest pain or neurological deficits: - Schedule an outpatient Cardiology consultation (e.g., Dr. Ali Khan, Shifa / Faiz Memorial Network, Islamabad). - Baseline diagnostics include a 12-Lead Electrocardiogram (ECG), Fasting Lipid Profile, HbA1c, and Renal Function Tests (Creatinine/eGFR). - Patients on Atorvastatin (Lipiget) or Aspirin should mainta"
+  },
+  {
+    "doc": "Cardiology Triage Sop",
+    "chunk_index": 2,
+    "text": "(Creatinine/eGFR). - Patients on Atorvastatin (Lipiget) or Aspirin should maintain daily adherence and log home blood pressure readings in My Health Records."
+  },
+  {
+    "doc": "Hospital Faq Booking Policy",
+    "chunk_index": 0,
+    "text": "# MediAssist AI — Appointment Booking, Rescheduling & Cancellation Policy ## Booking Process Patients can search verified PMDC-registered specialists by city and department, view real-time open 30-minute consultation slots, and confirm bookings directly through the Doctors Directory or Ask MediAssist AI assistant. Double-booking of any doctor's time slot is prevented atomically at the PostgreSQL database level. ## 24-Hour Rescheduling Policy Appointments may be rescheduled up to 24 hours prior t"
+  },
+  {
+    "doc": "Hospital Faq Booking Policy",
+    "chunk_index": 1,
+    "text": "-Hour Rescheduling Policy Appointments may be rescheduled up to 24 hours prior to the scheduled consultation time. Within 24 hours of the appointment, self-service rescheduling is locked; patients should cancel with a reason or contact hospital reception. ## Mandatory Medical Disclaimer All AI-generated recommendations, triage suggestions, and risk insights must be verified by a licensed medical professional. MediAssist AI augments clinical workflows and never replaces licensed physicians."
+  },
+  {
+    "doc": "Pulmonology Asthma Protocol",
+    "chunk_index": 0,
+    "text": "# Faiz Memorial Hospital — Pulmonology & Respiratory Care Protocol ## Asthma & Chronic Cough Management Patients experiencing persistent dry cough, mild wheezing, or post-viral bronchial irritation should consult a Pulmonologist. Recommended baseline evaluation includes pulse oximetry (SpO2), spirometry if indicated, and Chest X-Ray (PA view). ## Respiratory Red Flags Severe breathlessness at rest, inability to speak in full sentences, cyanosis, or \"cannot breathe\" symptoms trigger immediate eme"
+  },
+  {
+    "doc": "Pulmonology Asthma Protocol",
+    "chunk_index": 1,
+    "text": " in full sentences, cyanosis, or \"cannot breathe\" symptoms trigger immediate emergency escalation to Rescue 1122 and Emergency Room triage."
+  },
+  {
+    "doc": "Hypertension & Blood Pressure Management Guideline",
+    "chunk_index": 0,
+    "text": "Hypertension Clinical Protocol (Adult Outpatient Care) Normal blood pressure is below 120/80 mmHg. Elevated BP is 120-129/<80 mmHg. Stage 1 hypertension is 130-139 or 80-89 mmHg; Stage 2 is >=140 or >=90 mmHg. Hypertensive Crisis Warning: If systolic BP >= 180 mmHg or diastolic BP >= 120 mmHg WITH chest pain, shortness of breath, severe headache, vision changes, or numbness, treat as a medical emergency and call Rescue 1122 immediately. Lifestyle & Dietary Guidance: Limit sodium intake below 2,3"
+  },
+  {
+    "doc": "Hypertension & Blood Pressure Management Guideline",
+    "chunk_index": 1,
+    "text": "ue 1122 immediately. Lifestyle & Dietary Guidance: Limit sodium intake below 2,300 mg/day (ideally 1,500 mg/day), adopt DASH diet (fruits, vegetables, whole grains, low-fat dairy), engage in 150 minutes/week of moderate aerobic activity, avoid tobacco, and monitor home BP twice daily before morning and evening doses. Follow-up: Patients starting antihypertensives (ACE inhibitors, ARBs, CCBs, or thiazides) require a Cardiology or Internal Medicine review within 2 to 4 weeks with renal function an"
+  },
+  {
+    "doc": "Hypertension & Blood Pressure Management Guideline",
+    "chunk_index": 2,
+    "text": "ardiology or Internal Medicine review within 2 to 4 weeks with renal function and electrolyte check."
+  },
+  {
+    "doc": "Type 2 Diabetes & Blood Glucose Protocol",
+    "chunk_index": 0,
+    "text": "Diabetes & Glycemic Control Protocol Diagnostic Targets: Normal fasting plasma glucose < 100 mg/dL; Prediabetes 100-125 mg/dL; Diabetes >= 126 mg/dL or HbA1c >= 6.5%. For most non-pregnant adults with diabetes, target HbA1c < 7.0%, pre-meal glucose 80-130 mg/dL, and 2-hour post-meal glucose < 180 mg/dL. Hypoglycemia (Low Blood Sugar < 70 mg/dL): Symptoms include shakiness, sweating, dizziness, or confusion. Follow the 15-15 rule: consume 15g fast-acting carbohydrates (4 oz juice or 3-4 glucose t"
+  },
+  {
+    "doc": "Type 2 Diabetes & Blood Glucose Protocol",
+    "chunk_index": 1,
+    "text": "e 15-15 rule: consume 15g fast-acting carbohydrates (4 oz juice or 3-4 glucose tablets), recheck in 15 minutes. Seek urgent care if unresponsive. DKA / Hyperglycemia Red Flags: Blood glucose > 300 mg/dL with nausea, vomiting, abdominal pain, fruity breath, or rapid breathing requires immediate Emergency Room evaluation. Routine Care: Annual dilated retinal exam, urine albumin-to-creatinine ratio, lipid profile, and daily foot inspection. Book Endocrinology or General Physician consultation for m"
+  },
+  {
+    "doc": "Type 2 Diabetes & Blood Glucose Protocol",
+    "chunk_index": 2,
+    "text": "aily foot inspection. Book Endocrinology or General Physician consultation for medication titration."
+  },
+  {
+    "doc": "Fever, Influenza & Respiratory Triage SOP",
+    "chunk_index": 0,
+    "text": "Fever & Acute Respiratory Infection Triage Mild Viral Upper Respiratory Symptoms: Low-grade fever (< 101°F / 38.3°C), runny nose, mild sore throat, and body aches without breathing difficulty can be managed with oral hydration, rest, and paracetamol (acetaminophen) as weight/dose appropriate, followed by a General Physician tele-consultation or clinic visit if persisting beyond 48-72 hours. Red Flags Requiring Urgent ER / 1122: Oxygen saturation (SpO2) < 92%, shortness of breath at rest, persist"
+  },
+  {
+    "doc": "Fever, Influenza & Respiratory Triage SOP",
+    "chunk_index": 1,
+    "text": " ER / 1122: Oxygen saturation (SpO2) < 92%, shortness of breath at rest, persistent chest pain, bluish lips, confusion, stiff neck, or fever > 103°F (39.4°C) unresponsive to antipyretics. Dengue & Typhoid Caution (Regional Protocol): In persistent high fever > 3 days with retro-orbital pain, rash, or abdominal discomfort, avoid NSAIDs (ibuprofen/aspirin) due to bleeding risk until platelet count (CBC) is checked; consult Internal Medicine or General Physician."
+  },
+  {
+    "doc": "Dermatology Rashes, Eczema & Allergic Reactions",
+    "chunk_index": 0,
+    "text": "Dermatology & Allergic Skin Conditions Guide Common Outpatient Presentations: Atopic dermatitis (eczema), contact dermatitis, fungal tinea infections, urticaria (hives), and acne vulgaris. Recommend fragrance-free moisturizers, lukewarm showers, and avoiding known triggers. Avoid applying unprescribed potent topical steroids to facial or fungal rashes. Anaphylaxis Emergency Warning: If skin hives or swelling are accompanied by lip/tongue swelling, hoarse voice, throat tightness, wheezing, or diz"
+  },
+  {
+    "doc": "Dermatology Rashes, Eczema & Allergic Reactions",
+    "chunk_index": 1,
+    "text": "mpanied by lip/tongue swelling, hoarse voice, throat tightness, wheezing, or dizziness, this is anaphylaxis — administer epinephrine if prescribed and call Rescue 1122 immediately. Specialist Referral: Persistent, spreading, blistering, or painful skin lesions should be evaluated by a verified Dermatologist."
+  },
+  {
+    "doc": "Pediatrics Fever, Hydration & Vaccination Schedule",
+    "chunk_index": 0,
+    "text": "Pediatric Outpatient & Immunization Protocol Infant Fever Alert: Any fever >= 100.4°F (38.0°C) in an infant under 3 months old requires immediate Emergency Room evaluation — do not wait for a routine OPD slot. Oral Rehydration (ORS): For mild pediatric gastroenteritis/diarrhea, give frequent small sips of WHO-standard ORS. Warning signs of severe dehydration include sunken eyes, no tears, dry mouth, lethargy, or no wet diaper for > 6 hours. EPI & Routine Vaccinations: BCG & OPV-0 at birth; Penta"
+  },
+  {
+    "doc": "Pediatrics Fever, Hydration & Vaccination Schedule",
+    "chunk_index": 1,
+    "text": "et diaper for > 6 hours. EPI & Routine Vaccinations: BCG & OPV-0 at birth; Pentavalent + PCV + Rotavirus at 6, 10, and 14 weeks; Measles/MR at 9 and 15 months. Book a verified Pediatrician for growth tracking and immunization catch-up."
+  },
+  {
+    "doc": "Neurology Headache, Migraine & Stroke Red Flags",
+    "chunk_index": 0,
+    "text": "Neurology Headache & Stroke Triage Protocol Migraine vs Tension Headache: Tension headaches present as mild-to-moderate bilateral band-like pressure. Migraines are often unilateral, throbbing, and accompanied by nausea, photophobia, or visual aura. Keep a headache diary tracking sleep, hydration, and triggers before consulting a Neurologist. Stroke FAST Emergency Protocol: Face drooping, Arm weakness, Speech difficulty, Time to call Rescue 1122 immediately. Sudden 'thunderclap' worst-ever headac"
+  },
+  {
+    "doc": "Neurology Headache, Migraine & Stroke Red Flags",
+    "chunk_index": 1,
+    "text": "ty, Time to call Rescue 1122 immediately. Sudden 'thunderclap' worst-ever headache, new seizure, or sudden vision loss also require immediate Emergency care (thrombolysis window is time-critical)."
+  },
+  {
+    "doc": "Gastroenterology Acidity, Gastritis & Abdominal Care",
+    "chunk_index": 0,
+    "text": "Gastroenterology Outpatient Guidance GERD & Gastritis: Heartburn, acid reflux, and mild epigastric discomfort improve with smaller meals, avoiding spicy/fried foods, not lying down within 2-3 hours of eating, and elevating the head of the bed. Urgent Red Flags: Black tarry stools (melena), vomiting blood, severe right-lower-quadrant abdominal pain with fever (possible appendicitis), persistent jaundice, or inability to keep fluids down for 24 hours require urgent hospital evaluation. Book a Gast"
+  },
+  {
+    "doc": "Gastroenterology Acidity, Gastritis & Abdominal Care",
+    "chunk_index": 1,
+    "text": "to keep fluids down for 24 hours require urgent hospital evaluation. Book a Gastroenterologist or General Physician for persistent dyspepsia > 2 weeks or H. pylori testing."
+  },
+  {
+    "doc": "Orthopedics Back Pain, Sprains & Joint Care",
+    "chunk_index": 0,
+    "text": "Orthopedics & Musculoskeletal Triage Acute Soft-Tissue Strain/Sprain: Apply RICE (Rest, Ice 15-20 min, Compression, Elevation) during the first 48 hours for mild ankle or knee sprains without deformity. Red Flags Requiring Urgent Imaging/ER: Inability to bear weight, visible joint deformity, numbness/tingling in legs, saddle anesthesia, or loss of bowel/bladder control with back pain (cauda equina emergency). Chronic knee osteoarthritis or persistent lower back pain > 4 weeks should be booked wi"
+  },
+  {
+    "doc": "Orthopedics Back Pain, Sprains & Joint Care",
+    "chunk_index": 1,
+    "text": " knee osteoarthritis or persistent lower back pain > 4 weeks should be booked with an Orthopedic Specialist."
+  },
+  {
+    "doc": "Laboratory Test Preparation & Preventive Screening",
+    "chunk_index": 0,
+    "text": "Diagnostic Lab Preparation & Annual Screening Guide Fasting Requirements: Lipid profile and fasting blood glucose require 8 to 12 hours of overnight fasting (plain water is permitted; avoid tea, coffee, and juice). HbA1c, CBC, Thyroid (TSH), and Liver/Kidney function tests generally do not require fasting. Medication Timing: Unless instructed otherwise by your doctor, take regular blood pressure medications with a sip of water on the morning of blood draw. Preventive Screening: Adults >= 35 year"
+  },
+  {
+    "doc": "Laboratory Test Preparation & Preventive Screening",
+    "chunk_index": 1,
+    "text": "p of water on the morning of blood draw. Preventive Screening: Adults >= 35 years should check annual BP, fasting glucose/HbA1c, and lipid panel. Cardiac risk assessment (XGBoost + SHAP in Doctor CDSS) integrates age, BP, cholesterol, fasting sugar, and ECG findings."
+  },
+  {
+    "doc": "MediAssist AI Booking, Telemedicine & Clinic Policies",
+    "chunk_index": 0,
+    "text": "MediAssist AI Platform & Hospital Network Policies Appointment Booking: Patients can book verified Hospital OPD or Personal Private Clinic slots by city (Islamabad, Lahore, Karachi, Rawalpindi) and specialty. All bookings use real-time transactional slot locking to prevent double-booking. Cancellations & Rescheduling: Appointments may be cancelled or rescheduled directly from 'My Appointments' at least 2 hours prior to the scheduled time. Telemedicine & AI Safety: MediAssist AI provides educatio"
+  },
+  {
+    "doc": "MediAssist AI Booking, Telemedicine & Clinic Policies",
+    "chunk_index": 1,
+    "text": "to the scheduled time. Telemedicine & AI Safety: MediAssist AI provides educational guidance grounded in hospital SOPs and helps locate specialists, but never diagnoses or prescribes autonomously. Every prescription and clinical decision is verified by a PMDC-licensed physician."
+  },
+  {
+    "doc": "Endocrinology & Thyroid Disorder Protocol",
+    "chunk_index": 0,
+    "text": "Endocrinology & Thyroid Care Guideline Hypothyroidism vs Hyperthyroidism: Unexplained weight gain, fatigue, cold intolerance, and dry skin may suggest hypothyroidism (elevated TSH). Weight loss, palpitations, heat intolerance, and tremors may suggest hyperthyroidism (suppressed TSH). Follow-up: Always check serum TSH and Free T4 before adjusting levothyroxine or antithyroid medication. Take levothyroxine on an empty stomach 30-60 minutes before breakfast. Book an Endocrinologist for hormone pane"
+  },
+  {
+    "doc": "Endocrinology & Thyroid Disorder Protocol",
+    "chunk_index": 1,
+    "text": "stomach 30-60 minutes before breakfast. Book an Endocrinologist for hormone panel interpretation."
+  },
+  {
+    "doc": "ENT Ear, Nose, Throat & Sinusitis SOP",
+    "chunk_index": 0,
+    "text": "ENT Outpatient & Acute Sinus/Throat Protocol Viral vs Bacterial Sore Throat: Mild sore throat with cough and runny nose is usually viral and improves with warm saline gargles, hydration, and paracetamol. High fever, swollen tonsils with white exudates, and tender neck nodes without cough warrant ENT or GP evaluation for strep pharyngitis. Sinusitis & Ear Care: Steam inhalation and saline nasal sprays relieve mild sinus congestion. Avoid inserting cotton swabs into the ear canal. Urgent red flags"
+  },
+  {
+    "doc": "ENT Ear, Nose, Throat & Sinusitis SOP",
+    "chunk_index": 1,
+    "text": "us congestion. Avoid inserting cotton swabs into the ear canal. Urgent red flags: severe ear pain with high fever, facial swelling, or sudden hearing loss."
+  },
+  {
+    "doc": "Ophthalmology Eye Care & Vision Red Flags",
+    "chunk_index": 0,
+    "text": "Ophthalmology & Urgent Eye Triage Conjunctivitis & Dry Eyes: Mild eye redness or gritty irritation improves with preservative-free artificial tears and strict hand hygiene; avoid rubbing eyes or sharing towels. Never apply steroid eye drops without an Ophthalmologist's exam. Emergency Eye Red Flags: Sudden vision loss, severe eye pain with headache/halos (acute angle-closure glaucoma), chemical splash, or penetrating eye injury require immediate Emergency Room / Ophthalmologist care."
+  },
+  {
+    "doc": "Psychiatry Anxiety, Stress & Sleep Hygiene",
+    "chunk_index": 0,
+    "text": "Mental Health, Anxiety & Sleep Hygiene Protocol Sleep Hygiene: Keep a consistent sleep/wake schedule, avoid screens and caffeine 4-6 hours before bed, and practice slow diaphragmatic breathing (4-7-8 technique) for acute stress or panic episodes. Specialist Care: Persistent low mood, panic attacks, or insomnia lasting >2 weeks benefit from a confidential Psychiatrist consultation. Crisis Alert: Any thoughts of self-harm require immediate family support and emergency 1122 / hospital intervention."
+  },
+  {
+    "doc": "Urology Kidney Stones & UTI Management",
+    "chunk_index": 0,
+    "text": "Urology & Urinary Tract Care Guideline Urinary Tract Infection (UTI): Burning urination, urinary frequency, and suprapubic discomfort require urine routine/culture testing before starting targeted antibiotics. Increase plain water intake (2-2.5L/day unless fluid-restricted). Kidney Stone & Emergency Red Flags: Severe flank pain radiating to the groin with blood in urine (hematuria), persistent vomiting, or high fever with chills (obstructive pyelonephritis) requires urgent Urologist or ER evalua"
+  },
+  {
+    "doc": "Urology Kidney Stones & UTI Management",
+    "chunk_index": 1,
+    "text": " with chills (obstructive pyelonephritis) requires urgent Urologist or ER evaluation."
+  },
+  {
+    "doc": "Gynecology & Women's Preventive Care",
+    "chunk_index": 0,
+    "text": "Gynecology & Antenatal Outpatient Guide Routine & Antenatal Care: Early prenatal registration, folic acid supplementation (400 mcg/day), iron/hemoglobin monitoring, blood pressure checks, and scheduled ultrasound screening support healthy pregnancy outcomes. Urgent Obstetric/Gynecologic Red Flags: Severe pelvic pain, heavy vaginal bleeding, severe headache with blurred vision or high BP during pregnancy (pre-eclampsia warning), or reduced fetal movements require immediate emergency evaluation."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "model_name": "XGBoost Cardiology Heart Disease Classifier (UCI Real Dataset)",
+  "dataset": "UCI ML Repository Heart Disease (Cleveland + Hungarian + Switzerland + VA)",
+  "n_total": 920,
+  "n_train": 736,
+  "n_test": 184,
+  "cv_roc_auc": 0.8593,
+  "test_roc_auc": 0.9107,
+  "test_accuracy": 0.8207,
+  "test_f1": 0.8406,
+  "features": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak"
+  ]
+}

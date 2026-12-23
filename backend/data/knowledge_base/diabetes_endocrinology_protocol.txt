@@ -1,0 +1,5 @@
+Diabetes & Glycemic Control Protocol
+Diagnostic Targets: Normal fasting plasma glucose < 100 mg/dL; Prediabetes 100-125 mg/dL; Diabetes >= 126 mg/dL or HbA1c >= 6.5%. For most non-pregnant adults with diabetes, target HbA1c < 7.0%, pre-meal glucose 80-130 mg/dL, and 2-hour post-meal glucose < 180 mg/dL.
+Hypoglycemia (Low Blood Sugar < 70 mg/dL): Symptoms include shakiness, sweating, dizziness, or confusion. Follow the 15-15 rule: consume 15g fast-acting carbohydrates (4 oz juice or 3-4 glucose tablets), recheck in 15 minutes. Seek urgent care if unresponsive.
+DKA / Hyperglycemia Red Flags: Blood glucose > 300 mg/dL with nausea, vomiting, abdominal pain, fruity breath, or rapid breathing requires immediate Emergency Room evaluation.
+Routine Care: Annual dilated retinal exam, urine albumin-to-creatinine ratio, lipid profile, and daily foot inspection. Book Endocrinology or General Physician consultation for medication titration.

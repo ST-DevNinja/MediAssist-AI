@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faiz Memorial Hospital, Islamabad — Official Portal</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      margin: 0;
+      background: #f8fafc;
+      color: #1e293b;
+    }
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 16px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0F6E56;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 24px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 44px;
+      color: #0f172a;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      font-size: 18px;
+      color: #64748b;
+      max-width: 700px;
+      margin: 0 auto 32px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 48px;
+      text-align: left;
+    }
+    .info-card {
+      background: #ffffff;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    }
+    .info-card h3 {
+      margin-top: 0;
+      color: #0F6E56;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🏥 Faiz Memorial Hospital</div>
+    <nav style="display: flex; gap: 24px; font-size: 14px; font-weight: 500;">
+      <a href="#" style="color: #64748b; text-decoration: none;">Departments</a>
+      <a href="#" style="color: #64748b; text-decoration: none;">Doctors</a>
+      <a href="#" style="color: #64748b; text-decoration: none;">Services</a>
+      <a href="#" style="color: #64748b; text-decoration: none;">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Premier Healthcare Excellence in Islamabad</h1>
+    <p>Providing 24/7 specialized clinical care, diagnostics, and patient support across 10 medical departments.</p>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>🚨 Emergency 24/7</h3>
+        <p>Immediate acute trauma and cardiac care triage. Dial 1122 or hospital emergency directly.</p>
+      </div>
+      <div class="info-card">
+        <h3>👨‍⚕️ Specialist Clinics</h3>
+        <p>Over 40 PMDC certified consultants across Cardiology, Pulmonology, Orthopedics, and Pediatrics.</p>
+      </div>
+      <div class="info-card">
+        <h3>🤖 AI Patient Navigation</h3>
+        <p>Use our online MediAssist AI assistant on the bottom-right for instant questions and doctor booking.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- MediAssist AI Embeddable Script Integration -->
+  <script 
+    src="./embed.js" 
+    data-hospital-id="00000000-0000-0000-0000-000000000001"
+    data-api-base="http://localhost:8000">
+  </script>
+</body>
+</html>

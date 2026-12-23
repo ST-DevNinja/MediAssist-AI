@@ -1,0 +1,4 @@
+MediAssist AI Platform & Hospital Network Policies
+Appointment Booking: Patients can book verified Hospital OPD or Personal Private Clinic slots by city (Islamabad, Lahore, Karachi, Rawalpindi) and specialty. All bookings use real-time transactional slot locking to prevent double-booking.
+Cancellations & Rescheduling: Appointments may be cancelled or rescheduled directly from 'My Appointments' at least 2 hours prior to the scheduled time.
+Telemedicine & AI Safety: MediAssist AI provides educational guidance grounded in hospital SOPs and helps locate specialists, but never diagnoses or prescribes autonomously. Every prescription and clinical decision is verified by a PMDC-licensed physician.

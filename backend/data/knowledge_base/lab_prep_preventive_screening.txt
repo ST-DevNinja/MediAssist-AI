@@ -1,0 +1,4 @@
+Diagnostic Lab Preparation & Annual Screening Guide
+Fasting Requirements: Lipid profile and fasting blood glucose require 8 to 12 hours of overnight fasting (plain water is permitted; avoid tea, coffee, and juice). HbA1c, CBC, Thyroid (TSH), and Liver/Kidney function tests generally do not require fasting.
+Medication Timing: Unless instructed otherwise by your doctor, take regular blood pressure medications with a sip of water on the morning of blood draw.
+Preventive Screening: Adults >= 35 years should check annual BP, fasting glucose/HbA1c, and lipid panel. Cardiac risk assessment (XGBoost + SHAP in Doctor CDSS) integrates age, BP, cholesterol, fasting sugar, and ECG findings.

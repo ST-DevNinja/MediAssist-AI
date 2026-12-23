@@ -1,0 +1,4 @@
+Fever & Acute Respiratory Infection Triage
+Mild Viral Upper Respiratory Symptoms: Low-grade fever (< 101°F / 38.3°C), runny nose, mild sore throat, and body aches without breathing difficulty can be managed with oral hydration, rest, and paracetamol (acetaminophen) as weight/dose appropriate, followed by a General Physician tele-consultation or clinic visit if persisting beyond 48-72 hours.
+Red Flags Requiring Urgent ER / 1122: Oxygen saturation (SpO2) < 92%, shortness of breath at rest, persistent chest pain, bluish lips, confusion, stiff neck, or fever > 103°F (39.4°C) unresponsive to antipyretics.
+Dengue & Typhoid Caution (Regional Protocol): In persistent high fever > 3 days with retro-orbital pain, rash, or abdominal discomfort, avoid NSAIDs (ibuprofen/aspirin) due to bleeding risk until platelet count (CBC) is checked; consult Internal Medicine or General Physician.

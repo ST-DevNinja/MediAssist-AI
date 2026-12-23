@@ -1,0 +1,4 @@
+Pediatric Outpatient & Immunization Protocol
+Infant Fever Alert: Any fever >= 100.4°F (38.0°C) in an infant under 3 months old requires immediate Emergency Room evaluation — do not wait for a routine OPD slot.
+Oral Rehydration (ORS): For mild pediatric gastroenteritis/diarrhea, give frequent small sips of WHO-standard ORS. Warning signs of severe dehydration include sunken eyes, no tears, dry mouth, lethargy, or no wet diaper for > 6 hours.
+EPI & Routine Vaccinations: BCG & OPV-0 at birth; Pentavalent + PCV + Rotavirus at 6, 10, and 14 weeks; Measles/MR at 9 and 15 months. Book a verified Pediatrician for growth tracking and immunization catch-up.
